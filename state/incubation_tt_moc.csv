@@ -8,3 +8,4 @@ date,action,quote,quote_time_ny,prior_close,official_close,gap_bps,close_says_bu
 2026-12-07,MISSED_MONDAY,,,,721.1400,,True,,
 2026-12-14,MISSED_MONDAY,,,,697.4300,,True,,
 2026-12-21,MISSED_MONDAY,,,,731.4800,,False,,
+2026-12-28,MISSED_MONDAY,,,,738.5800,,True,,
